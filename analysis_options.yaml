@@ -1,0 +1,22 @@
+# Lint and analyzer configuration for the pion_resumable_upload package.
+#
+# Uses the official Dart team lint set as a baseline and enables the strict
+# language modes so the published package follows Dart conventions and earns
+# full pub.dev "follows conventions" points.
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  exclude:
+    - example/**
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - directives_ordering
+    - unawaited_futures
+    - prefer_relative_imports
+    - always_declare_return_types

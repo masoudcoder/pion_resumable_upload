@@ -1,0 +1,25 @@
+# Dart / Pub related
+.dart_tool/
+.packages
+build/
+pubspec.lock          # libraries (not apps) should not commit pubspec.lock
+.pub-cache/
+.pub/
+coverage/
+doc/api/
+
+# Test failures / generated
+.test_coverage.dart
+
+# Miscellaneous
+*.class
+*.log
+*.swp
+.DS_Store
+
+# IntelliJ / editors
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
